@@ -1,7 +1,7 @@
 🍄 MUSHROOM CLASSIFICATION AI SYSTEM - HƯỚNG DẪN CHI TIẾT
 ================================================================
 
-👨‍💻 Tác giả: Phong
+👨‍💻 Tác giả: Huy
 📅 Cập nhật: 2025
 🎯 Mục tiêu: Hệ thống AI phân loại nấm ăn được/độc với độ chính xác 99.9%
 
